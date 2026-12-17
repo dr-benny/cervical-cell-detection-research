@@ -1,0 +1,6 @@
+# Only the notebooks and docs are published.
+# Weights, dataset images and result images stay local.
+*
+!.gitignore
+!README.md
+!*.ipynb
